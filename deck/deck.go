@@ -75,11 +75,12 @@ func New() Deck {
 			x++
 		}
 	}
+	shuffle(d)
 
 	return d
 }
 
-func Shuffle(d Deck) Deck {
+func shuffle(d Deck) Deck {
 
 	for i := 0; i < len(d); i++ {
 		r := rand.Intn(i + 1)
